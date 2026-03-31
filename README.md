@@ -10,6 +10,7 @@ graph TD
     User --> UC3(Remove Item)
     User --> UC4(Search Item)
     User --> UC5(Exit Program)
+```
 
 ### Flowchart of the main workflow
 ```mermaid
@@ -30,6 +31,7 @@ graph TD
     Remove --> Menu
     
     Input -- 5 --> Stop([Exit Program])
+```
 ### Prompts
 1. "Analyze the Java program structure from GitHub cragkhit/unknownapp and identify the core functionality."
 2. "Generate a Python script that replicates the logic of adding and listing objects from a Java ArrayList implementation."
